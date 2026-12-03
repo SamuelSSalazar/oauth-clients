@@ -1,0 +1,19 @@
+{
+  "client_id": "https://samuelssalazar.github.io/oauth-clients/cimd/public.json",
+  "client_name": "Periscope Public CIMD Client",
+  "description": "Periscope public third-party CIMD client (PKCE, no client secret).",
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris": [
+    "http://localhost:3000/flows/callback",
+    "http://localhost:3000/api/callback",
+    "http://localhost:3001/flows/callback",
+    "http://localhost:3001/api/callback",
+    "https://localhost:3002/flows/callback",
+    "https://localhost:3002/api/callback",
+    "https://jwt.io"
+  ]
+}

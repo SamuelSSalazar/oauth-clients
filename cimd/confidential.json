@@ -1,0 +1,20 @@
+{
+  "client_id": "https://samuelssalazar.github.io/oauth-clients/cimd/confidential.json",
+  "client_name": "Periscope Confidential CIMD Client",
+  "description": "Periscope confidential third-party CIMD client (private_key_jwt).",
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://samuelssalazar.github.io/oauth-clients/cimd/jwks.json",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris": [
+    "http://localhost:3000/flows/callback",
+    "http://localhost:3000/api/callback",
+    "http://localhost:3001/flows/callback",
+    "http://localhost:3001/api/callback",
+    "https://localhost:3002/flows/callback",
+    "https://localhost:3002/api/callback",
+    "https://jwt.io"
+  ]
+}
