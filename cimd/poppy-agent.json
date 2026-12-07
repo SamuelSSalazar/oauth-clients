@@ -12,6 +12,6 @@
     "code"
   ],
   "redirect_uris": [
-    "https://localhost:3002/api/poppy/signin/callback"
+    "https://periscope.local.dev.auth0.com:3002/api/poppy/signin/callback"
   ]
 }
