@@ -16,6 +16,22 @@
       "kid": "poppy-rs256",
       "alg": "RS256",
       "use": "sig"
+    },
+    {
+      "kty": "RSA",
+      "n": "sycApFSu7e1Di-s1oU19o_uZmdG6ar3szSx5aXAXsXVAB_Bu84yGStqlLiy21ArdwHM2c7jEiQLO0FHLODDSJzWJlts5IrPkLTca8bZlgZnOlNn2jSwFMe6vfbI4V-GA3mvSuTc6KS2KxswiyVso9KPivi2ii7s5wtxmqvZpBSgiPB6mEhQCZOWkY5XIENxQhTSoFPnWmxySYTQszUvl9Axax76OgLKOGMj72VUPLrvbHcXK_UD_hmlH7QJpjF8f90dZ6NWGD9j97z6IphVN-_j-g6EwdcMCVwS60YaV8-2lQ6mt25Ez8Yklq5wvWX3msw-VjxDP0rkYF3bpqxI7hQ",
+      "e": "AQAB",
+      "kid": "poppy-ps256",
+      "alg": "PS256",
+      "use": "sig"
+    },
+    {
+      "kty": "RSA",
+      "n": "0sc013dOKxQwDbyjtQGsB7rP6BYz7Gs93pJspRifJJHeR-j503OpM5FsXNii69X7hl_SkgFpXdYxMub2UwggPLuz6bDO3K5Efu92_XNOi3uXdf9Yef1K_ahvAY7BnD6A4qehw7jjOQwxALT0nORi5kDaveDW16CtO4IB9nBAf-_lko-vuBe0ddVB70BgZDQU8vFD75pl_nuanYJkS2WHjqhFXR-OLyqScSQ7MBFJ2lCkU5hF0e79Qup--_gR4KJJh2r2dloGkdi8NmK5uq7d50RVM7l0HljjtsBW08wqp9J0i2fjOVlx41hTDcBwWyr7sMUrHPU5TXZrw7m4NV7iXw",
+      "e": "AQAB",
+      "kid": "poppy-ps384",
+      "alg": "PS384",
+      "use": "sig"
     }
   ]
 }
